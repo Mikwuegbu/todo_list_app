@@ -5,6 +5,7 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 ## ✨ Features
 
 ### Core Features
+
 - ✅ **Task Management**: Add, complete, and delete tasks
 - 📝 **Rich Task Details**: Title (required) and description (optional)
 - 🎯 **Visual Task States**: Clear distinction between completed and incomplete tasks
@@ -14,6 +15,7 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 - 📱 **Responsive Design**: Works beautifully on phones and tablets
 
 ### Advanced Features
+
 - 📅 **Due Dates**: Set and track task due dates
 - ⚡ **Quick Date Selection**: Today, Tomorrow, Next Week shortcuts
 - 🚨 **Overdue Indicators**: Visual alerts for overdue tasks
@@ -22,6 +24,7 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 - 🌐 **Cross-Platform**: Works on iOS, Android, and Web
 
 ### User Experience
+
 - 🎯 **Empty States**: Helpful messages when no tasks are present
 - ⚡ **Fast Performance**: Optimized with React.memo and useMemo
 - 🔄 **Smooth Animations**: Delightful micro-interactions
@@ -31,6 +34,7 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Node.js (v16 or higher)
 - npm or yarn
 - Expo CLI (`npm install -g @expo/cli`)
@@ -38,17 +42,20 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 ### Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone <repository-url>
    cd todo-app
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
 
 3. **Start the development server**
+
    ```bash
    npm start
    ```
@@ -61,6 +68,7 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 ## 📱 Usage
 
 ### Adding Tasks
+
 1. Tap the **+** button (floating action button)
 2. Enter a task title (required)
 3. Optionally add a description
@@ -68,12 +76,14 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 5. Tap **Save** to create the task
 
 ### Managing Tasks
+
 - **Complete**: Tap the checkbox to mark as done
 - **Delete**: Tap the trash icon to remove
 - **Search**: Use the search bar to find specific tasks
 - **Filter**: Use tabs to view All, Active, or Completed tasks
 
 ### Due Dates
+
 - Tasks show due dates with calendar icons
 - Overdue tasks are highlighted in red
 - Quick date options: Today, Tomorrow, Next Week
@@ -81,6 +91,7 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 ## 🏗️ Architecture
 
 ### Project Structure
+
 ```
 ├── app/                    # Expo Router pages
 │   ├── (tabs)/            # Tab navigation
@@ -104,11 +115,13 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 ```
 
 ### State Management
+
 - **@nkzw/create-context-hook**: Global task state management
 - **AsyncStorage**: Local data persistence
 - **React Query**: Future-ready for server synchronization
 
 ### Key Technologies
+
 - **React Native**: Cross-platform mobile development
 - **TypeScript**: Type safety and better developer experience
 - **Expo Router**: File-based navigation system
@@ -118,6 +131,7 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 ## 🎨 Design System
 
 ### Colors
+
 - **Primary**: #007AFF (iOS Blue)
 - **Success**: #34C759 (Green for completed tasks)
 - **Danger**: #FF3B30 (Red for overdue/delete actions)
@@ -127,6 +141,7 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 - **Secondary Text**: #8E8E93 (Muted text)
 
 ### Typography
+
 - **Large Title**: 32px, Bold (Screen titles)
 - **Title**: 20px, Semibold (Section headers)
 - **Body**: 16px, Regular (Main content)
@@ -134,6 +149,7 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 - **Small**: 12px, Medium (Badges, dates)
 
 ### Spacing
+
 - **Base unit**: 8px
 - **Small**: 8px
 - **Medium**: 16px
@@ -143,12 +159,14 @@ A beautiful, production-ready Todo List app built with React Native, TypeScript,
 ## 🧪 Testing
 
 The app is built with testing in mind:
+
 - Components use `testID` props for UI testing
 - Pure functions for easy unit testing
 - Modular architecture for isolated testing
 - TypeScript for compile-time error catching
 
 ### Running Tests
+
 ```bash
 # Unit tests (when implemented)
 npm test
@@ -163,11 +181,13 @@ npm run lint
 ## 📦 Building for Production
 
 ### Development Build
+
 ```bash
 npx expo export
 ```
 
 ### Production Build
+
 ```bash
 # iOS
 npx expo build:ios
@@ -179,13 +199,16 @@ npx expo build:android
 ## 🔧 Configuration
 
 ### Customization
+
 - **Colors**: Edit `constants/colors.ts`
 - **Task Fields**: Modify `types/task.ts`
 - **Storage**: Configure in `hooks/use-tasks.ts`
 - **Navigation**: Update `app/_layout.tsx`
 
 ### Environment Variables
+
 Create `.env` file for configuration:
+
 ```env
 EXPO_PUBLIC_API_URL=your-api-url
 ```
@@ -199,6 +222,7 @@ EXPO_PUBLIC_API_URL=your-api-url
 5. Open a Pull Request
 
 ### Development Guidelines
+
 - Follow TypeScript best practices
 - Use functional components with hooks
 - Implement proper error handling
@@ -219,6 +243,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 If you have any questions or need help:
+
 - Create an issue on GitHub
 - Check the [Expo Documentation](https://docs.expo.dev/)
 - Visit [React Native Documentation](https://reactnative.dev/)
